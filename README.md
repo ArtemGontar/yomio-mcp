@@ -166,7 +166,7 @@ claude mcp add --transport stdio yomio -- npx -y yomio-mcp-stdio
 The public MCP grant has the `mcp:read` scope.
 The public server exposes read-only tools for expenses, income, accounts, budgets, categories, recurring payments, and spending summaries.
 It does not expose expense creation, edits, or notes.
-It reads only the account that signed in and does not include Family Group members' records.
+It reads the account that signed in, plus the records shared in that account's Family Group.
 
 Each person signs in to their own Yomio account.
 The package contains no database credentials or shared user token.
